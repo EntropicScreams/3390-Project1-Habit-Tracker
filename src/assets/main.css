@@ -1,0 +1,59 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.textStyle {
+    font-family: monospace;
+    font-size: 1.5rem;
+}
+
+#divContainer {
+    overflow: auto;
+    height: 100dvh;
+    padding: 2em;
+    display: flex;
+    flex-direction: column;
+    row-gap: 5em;
+    justify-content: center;
+    align-items: center;
+}
+
+#divDataContainer {
+    min-width: 50%;
+    width: 85%;
+    min-height: 60%;
+    background-color: orange;
+    padding: 0.8em;
+    border-radius: 3px;
+    border: 0.3em wheat;
+    border-style: inset;
+    overflow: scroll;
+}
+
+#divUserAction {
+    background-color: blue;
+    width: 80%;
+    min-height: 35%;
+    border-radius: 3px;
+    border: 0.3em wheat;
+    border-style: inset;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+    row-gap: 3em;
+}
+
+#divLabels {
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+}
+
+#divActions {
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+}
